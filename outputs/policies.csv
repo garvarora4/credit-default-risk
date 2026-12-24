@@ -1,0 +1,8 @@
+policy,flagged_pct,defaults_caught_pct,precision_pct,net_benefit_per_1000
+"Balance only, no risk score",33.122,31.1463,20.806,774671.9272
+Flag 2+ months late,10.3621,32.2021,68.7601,438425.6766
+Flag anyone late,22.3427,50.3017,49.8133,471032.2409
+"Boosting, one cutoff",30.6524,62.9713,45.4545,400364.028
+"Status table, cutoff by balance",26.5643,37.9336,31.5955,886725.8969
+"Logistic, cutoff by balance",25.2461,41.3273,36.2194,928502.8867
+"Boosting, cutoff by balance",23.3105,40.724,38.6543,923153.7594

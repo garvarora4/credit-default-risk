@@ -1,0 +1,6 @@
+september_status,clients,defaults,default_rate_pct,lift,share_of_clients_pct,share_of_defaults_pct
+1. No card use,2759,365,13.2,0.6,9.2,5.5
+2. Paid in full,5686,954,16.8,0.76,19.0,14.4
+3. Revolving,14737,1888,12.8,0.58,49.1,28.5
+4. 1 month late,3688,1252,33.9,1.53,12.3,18.9
+5. 2+ months late,3130,2177,69.6,3.14,10.4,32.8

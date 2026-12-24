@@ -1,0 +1,98 @@
+{
+  "project": "credit-default-risk",
+  "dataset": {
+    "clients": 30000,
+    "defaults": 6636,
+    "default_rate_pct": 22.12,
+    "clients_modelled": 29965,
+    "test_clients": 5993
+  },
+  "models_test": {
+    "Logistic regression": {
+      "roc_auc": 0.7659,
+      "pr_auc": 0.5323,
+      "brier": 0.1378,
+      "calibration_error": 0.0139
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.7771,
+      "pr_auc": 0.5613,
+      "brier": 0.1352,
+      "calibration_error": 0.0092
+    },
+    "Gradient boosting + personal attributes": {
+      "roc_auc": 0.7774,
+      "pr_auc": 0.5633,
+      "brier": 0.1352,
+      "calibration_error": 0.0123
+    }
+  },
+  "cv_roc_auc": {
+    "logistic": 0.777,
+    "boosting": 0.7874,
+    "boosting_demographics": 0.7879
+  },
+  "best_params": {
+    "max_iter": 100,
+    "max_leaf_nodes": 12,
+    "min_samples_leaf": 200
+  },
+  "test_roc_auc_clients_not_late_in_september": 0.6802,
+  "cost_assumptions": {
+    "flag_cost_ntd": 1500,
+    "loss_given_default": 0.7,
+    "save_rate": 0.2,
+    "flag_when_risk_times_balance_exceeds_ntd": 10714
+  },
+  "single_cutoff": {
+    "average_defaulter_balance": 48063,
+    "flat_threshold": 0.2229
+  },
+  "main_policy": {
+    "name": "Boosting, cutoff by balance",
+    "flagged_pct": 23.3105,
+    "defaults_caught_pct": 40.724,
+    "precision_pct": 38.6543,
+    "net_benefit_per_1000": 923154,
+    "break_even_save_rate": 0.0549
+  },
+  "net_benefit_per_1000_by_policy": {
+    "Balance only, no risk score": 774672,
+    "Flag 2+ months late": 438426,
+    "Flag anyone late": 471032,
+    "Boosting, one cutoff": 400364,
+    "Status table, cutoff by balance": 886726,
+    "Logistic, cutoff by balance": 928503,
+    "Boosting, cutoff by balance": 923154
+  },
+  "intervals_95": {
+    "boosting_auc": [
+      0.7627,
+      0.7909
+    ],
+    "boosting_minus_logistic_auc": [
+      0.0051,
+      0.0175
+    ],
+    "demographics_auc_gain": [
+      -0.0024,
+      0.0028
+    ],
+    "net_benefit": [
+      785136,
+      1068367
+    ],
+    "gain_vs_2plus_late_rule": [
+      370126,
+      599930
+    ],
+    "gain_vs_status_table": [
+      4353,
+      69925
+    ],
+    "gain_vs_logistic": [
+      -30996,
+      21231
+    ]
+  }
+}

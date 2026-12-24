@@ -1,0 +1,6 @@
+limit_quintile,min_limit,max_limit,default_rate_pct,balance_per_defaulter,share_of_defaults_pct,share_of_defaulted_balance_pct
+1,10000,50000,33.0,18473.0,29.8,11.3
+2,50000,100000,26.3,41405.0,23.8,20.3
+3,100000,180000,20.7,57829.0,18.7,22.3
+4,180000,270000,16.9,65268.0,15.3,20.6
+5,270000,1000000,13.7,99571.0,12.4,25.5

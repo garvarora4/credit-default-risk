@@ -1,0 +1,10 @@
+priority,september_status,balance_tier,clients,default_rate_pct,defaulted_balance_per_client,cum_clients_pct,cum_defaulted_balance_pct
+1,2+ months late,high,1315,69.3,85516.0,4.4,34.9
+2,1 month late,high,662,39.3,43041.0,6.6,43.8
+3,2+ months late,middle,1293,71.6,18549.0,10.9,51.2
+4,not late,high,8023,10.8,14810.0,37.6,88.1
+5,1 month late,middle,1016,41.7,9162.0,41.0,91.0
+6,not late,middle,7691,13.0,3184.0,66.7,98.6
+7,2+ months late,low,522,65.1,1874.0,68.4,98.9
+8,not late,low,7468,17.9,386.0,93.3,99.8
+9,1 month late,low,2010,28.3,268.0,100.0,100.0

@@ -1,0 +1,10 @@
+utilisation_band,august_bill_paid,clients,default_rate_pct,risk_rank
+1. under 30% of limit,a. paid all of it,5802,12.7,5
+1. under 30% of limit,b. paid 10% or more,2560,12.4,6
+1. under 30% of limit,c. paid under 10%,1712,12.3,7
+1. under 30% of limit,d. no August bill,1778,19.2,1
+2. 30% to 80%,a. paid all of it,164,9.8,9
+2. 30% to 80%,b. paid 10% or more,1292,17.5,2
+2. 30% to 80%,c. paid under 10%,3945,10.7,8
+3. 80% or more,b. paid 10% or more,574,16.7,3
+3. 80% or more,c. paid under 10%,5137,15.8,4

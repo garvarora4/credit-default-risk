@@ -1,0 +1,4 @@
+,roc_auc,pr_auc,brier,calibration_error
+Logistic regression,0.7659,0.5323,0.1378,0.0139
+Gradient boosting,0.7771,0.5613,0.1352,0.0092
+Gradient boosting + personal attributes,0.7774,0.5633,0.1352,0.0123
