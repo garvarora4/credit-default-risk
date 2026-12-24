@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rare disease market sizing, Canada and US | Garv Arora</title>
+<meta name="description" content="An editable bottom-up market model for cystic fibrosis, hemophilia A and spinal muscular atrophy treatments in Canada and the US.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the model</a>
+<header class="top"><nav aria-label="Site"><a href="../../index.html">Garv Arora</a><a href="#evidence">Method and limits</a></nav></header>
+<main>
+  <section class="intro">
+    <h1>How big is a rare disease market, once you count the patients?</h1>
+    <p>I built this model to size treatment markets in Canada and the US from the patient up. It starts with population, works down to people on treatment, then applies a net price. Change any input and the results follow.</p>
+    <p class="quiet">Each default shows its source or is marked as an assumption. This is a student project and is not investment or medical advice.</p>
+  </section>
+
+  <noscript><p class="error">This model needs JavaScript to run. The method and defaults are in README.md and data/assumptions.js.</p></noscript>
+
+  <section id="tool" aria-label="Market model">
+    <div class="controls">
+      <fieldset class="seg" id="disease"><legend>Disease</legend></fieldset>
+      <fieldset class="seg" id="scenario"><legend>Load a scenario</legend>
+        <button type="button" data-s="low">Low</button><button type="button" data-s="base">Base</button><button type="button" data-s="high">High</button>
+      </fieldset>
+      <div class="actions"><button type="button" id="reset">Reset all</button><button type="button" id="export" class="primary">Export CSV</button></div>
+    </div>
+    <p id="about" class="about"></p>
+
+    <div class="grid">
+      <section class="tiles" aria-label="Headline results"><dl id="tiles"></dl></section>
+
+      <section class="inputs" aria-labelledby="inputs-h">
+        <h2 id="inputs-h">Assumptions</h2>
+        <fieldset class="seg" id="country"><legend>Country to edit</legend></fieldset>
+        <ul class="key"><li><span class="tag source">Source</span> stated in the cited document</li><li><span class="tag derived">Derived</span> worked out from cited figures</li><li><span class="tag assumption">Assumption</span> my judgement</li></ul>
+        <div id="fields"></div>
+      </section>
+
+      <div class="results">
+        <section aria-labelledby="cas-h">
+          <h2 id="cas-h">From everyone with the disease to people on treatment</h2>
+          <p class="legend"><span class="sw us"></span>United States <span class="sw ca"></span>Canada</p>
+          <div class="chart" id="cascade"></div>
+          <details><summary>View as table</summary><div class="scroll" id="cascade-t"></div></details>
+        </section>
+        <div class="metric"><label for="metric">Measure for the next two charts</label>
+          <select id="metric"><option value="treatedMarket">Treated market</option><option value="tam">TAM</option><option value="sam">SAM</option><option value="som">SOM</option></select></div>
+        <section aria-labelledby="sc-h">
+          <h2 id="sc-h">Low, base and high cases</h2>
+          <p class="quiet">Low and high move every input the same way at once, so treat them as outer bounds.</p>
+          <p class="legend"><span class="sw us"></span>United States <span class="sw ca"></span>Canada</p>
+          <div class="chart" id="scenarios"></div>
+          <details><summary>View as table</summary><div class="scroll" id="scenarios-t"></div></details>
+        </section>
+        <section aria-labelledby="se-h">
+          <h2 id="se-h">Which input matters most</h2>
+          <p class="quiet">Each bar moves one input from its low case to its high case value and holds the rest at your current settings. The eight largest are shown. A bigger discount means a smaller market, so its low case is the larger discount.</p>
+          <p class="legend"><span class="sw lo"></span>Low case value <span class="sw hi"></span>High case value</p>
+          <div class="chart" id="tornado"></div>
+          <details><summary>View all as table</summary><div class="scroll" id="tornado-t"></div></details>
+        </section>
+    <section aria-labelledby="cmp-h">
+          <h2 id="cmp-h">The three diseases side by side</h2>
+          <p class="quiet">Uses your current settings for each disease. Money is in US$ for both countries combined.</p>
+          <div class="scroll" id="compare" tabindex="0" role="region" aria-labelledby="cmp-h"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="wide conclude" aria-labelledby="con-h">
+    <h2 id="con-h">What I'd conclude</h2>
+    <p class="quiet">These use the base case and do not change with your edits.</p>
+    <ol id="takeaways"></ol>
+  </section>
+
+  <section class="wide text" id="evidence" aria-labelledby="met-h">
+    <h2 id="met-h">Method</h2>
+    <p>For each country: population × prevalence × diagnosed × eligible × treated gives people on treatment. List price less the assumed discount gives net price. Canadian results are converted to US$ for the combined total.</p>
+    <dl class="defs">
+      <div><dt>TAM</dt><dd>Everyone living with the disease × net price.</dd></div>
+      <div><dt>SAM</dt><dd>Diagnosed and eligible people × net price.</dd></div>
+      <div><dt>Treated market</dt><dd>People on treatment × net price. This is a yearly run rate at the modelled price.</dd></div>
+      <div><dt>SOM</dt><dd>Treated market × the share a new entrant could win. That share is a placeholder in every case.</dd></div>
+    </dl>
+    <h3>List price and net price</h3>
+    <p>List price is the published price before rebates. Net price is what the maker keeps. Net prices for these drugs are confidential, so every discount here is an assumption. All six list prices are cited, but the US hemophilia A and SMA prices date from launch.</p>
+    <h3>Limitations</h3>
+    <ul>
+      <li>One price stands in for a whole class of drugs. Dose, weight and age change the real cost.</li>
+      <li>Some people with SMA had a one-time gene therapy. Counting them at a yearly price overstates that market.</li>
+      <li>Registries miss people who are not seen at participating centres. Sources also cover different years.</li>
+      <li>Canadian eligibility and treatment rates are the weakest patient inputs. The cystic fibrosis rate is from 2022.</li>
+      <li>The model is a single year. It leaves out growth, new launches, gene therapy uptake, adherence and price changes.</li>
+      <li>Low and high ranges are mostly my judgement. They are not confidence intervals.</li>
+    </ul>
+    <h3>Sources</h3>
+    <ol id="sources" class="sources"></ol>
+  </section>
+</main>
+<footer><p><a href="../../index.html">Garv Arora</a></p></footer>
+<div class="readout" id="readout"></div>
+<p class="sr" aria-live="polite" id="live"></p>
+<div id="tip" role="tooltip" hidden></div>
+<script src="data/assumptions.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
