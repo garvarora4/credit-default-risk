@@ -1,30 +1,32 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GroceryPool | Garv Arora</title><meta name="description" content="UX case study: helping off-campus students share grocery trips."><link rel="stylesheet" href="../../assets/style.css"></head><body>
-<header class="wrap"><div class="top"><a class="name" href="../../index.html">Garv Arora</a><nav><a href="../../index.html#work">Work</a><a href="../../index.html#contact">Contact</a></nav></div></header>
+<header class="wrap"><div class="top"><a class="name" href="../../index.html">Garv Arora</a><nav><a href="../../index.html#work">Work</a><a href="../index.html">All projects</a><a href="../../index.html#contact">Contact</a></nav></div></header>
 <main class="wrap"><article>
-<p class="kind">UX research and design, team course project (SYDE 542)</p>
+<p class="kind">UX research and design, team of six (SYDE 542, winter 2026)</p>
 <h1>GroceryPool: sharing the grocery run</h1>
-<p class="lede">Off-campus students in Kitchener-Waterloo plan their shopping around what they can carry home. We designed an app that lets them split a trip with other students.</p>
-<div class="facts"><div><b>131</b><span>field observations</span></div><div><b>52</b><span>survey responses</span></div><div><b>94.2</b><span>SUS score in round 2, up from 85.8</span></div><div><b>100%</b><span>task success in round 2</span></div></div>
+<p class="lede">Off-campus students in Kitchener-Waterloo plan their shopping around what they can carry home. We designed an app that lets them share the trip with other students.</p>
+<div class="facts"><div><b>131</b><span>shoppers observed at six stores</span></div><div><b>52</b><span>survey responses</span></div><div><b>94.2</b><span>SUS score in round 2, up from 85.8</span></div><div><b>24 of 24</b><span>tasks completed in round 2</span></div></div>
+<h2>My part</h2>
+<p>I worked on data collection, set the agendas for our team meetings and reviewed another team's prototype against Nielsen's heuristics. In our second round of testing I ran the prototype while teammates led the session and took notes. The design is the work of all six of us.</p>
 <h2>The problem</h2>
-<p>We started by watching how students got groceries home in winter, then ran a survey. Students already had ways to get to the store. They were trading off cost, effort, timing and weight every week, and they had no easy way to team up with someone making the same trip.</p>
-<p>That changed the question from "how do we get students a ride?" to "how do we help them coordinate one?"</p>
-<h2>What we designed</h2>
-<p>A Figma prototype where a student can create a trip or join one. It covers trip matching, scheduled time windows, cost splitting, and how many bags each person is bringing.</p>
-<h2>How we tested it</h2>
-<ol><li><strong>Heuristic evaluation.</strong> Four peer evaluators reviewed the low-fidelity prototype against Nielsen's ten heuristics. We put every issue on one severity scale from 0 to 5.</li><li><strong>Two rounds of usability testing.</strong> People worked through set tasks while thinking aloud. We tracked task success, time, errors and SUS scores, and noted where they hesitated or turned back.</li></ol>
-<h2>What confused people</h2>
-<table><thead><tr><th>Where</th><th>What went wrong</th><th>What it taught us</th></tr></thead><tbody>
-<tr><td>Trip status</td><td>People weren't sure what state their trip was in.</td><td>Status has to be readable at a glance.</td></tr>
-<tr><td>Bag capacity</td><td>People weren't sure what the term meant.</td><td>Label things in the words people already use.</td></tr>
-<tr><td>Account settings</td><td>People had trouble finding them.</td><td>Navigation that feels obvious to the team still needs testing.</td></tr></tbody></table>
-<p>None of these was a big flaw alone. They added up over a task and made people less sure of themselves.</p>
-<h2>What changed</h2>
-<p>We made small, specific fixes to layout, labels and navigation, then tested again.</p>
-<figure class="pic"><svg viewBox="0 0 660 440" role="img" aria-label="System Usability Scale score rose from 85.8 in round 1 to 94.2 in round 2" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" fill="#1D2A2A"><rect width="660" height="440" fill="#fff"/><text x="40" y="52" font-size="22" font-weight="600">Usability score (SUS, out of 100)</text><text x="40" y="152" font-size="18">Round 1</text><rect x="140" y="122" width="386" height="48" fill="#A9C4C1"/><text x="540" y="154" font-size="26" font-weight="700">85.8</text><text x="40" y="242" font-size="18">Round 2</text><rect x="140" y="212" width="424" height="48" fill="#0F5C5C"/><text x="578" y="244" font-size="26" font-weight="700">94.2</text><path d="M140 100V290" stroke="#51605F"/><text x="40" y="345" font-size="18">Between rounds we reworked trip status, the</text><text x="40" y="371" font-size="18">bag capacity wording and where settings live.</text></svg>
-</figure>
+<p>In February we stood outside six grocery stores and recorded how 131 students got their food home. 64% walked or took transit. Many of them were carrying one or two bags, and we often saw people stop partway to shift the weight.</p>
+<p>The survey lined up with that. 63.5% said they walk or take transit, and only 2% use rideshare. Among students who had never used it, cost was the main reason.</p>
+<p>So the question became how to help students share a ride they couldn't justify alone.</p>
+<h2>Testing the first version</h2>
+<p>We started on paper and had four peer evaluators review the sketches. Missing navigation and the lack of any way to undo a mistake came out as the worst problems, so we fixed those first in Figma.</p>
+<p>Then we gave three people four tasks each. They finished 9 of 12. The score was already high at 85.8, but the misses pointed to specific screens.</p>
+<h2>What we changed on the home screen</h2>
+<div class="pair"><figure><img src="../../assets/img/gp-home-before.jpg" alt="GroceryPool home screen before testing, with View Details and Join Trip buttons side by side"><figcaption><b>Before.</b> Upcoming and available trips look the same, and each trip has two buttons that seem to do the same job.</figcaption></figure><figure><img src="../../assets/img/gp-home-after.jpg" alt="GroceryPool home screen after testing, with one button per trip and available trips shaded green"><figcaption><b>After.</b> Trips you can join are shaded green. Each card has one button that says what it does.</figcaption></figure></div>
+<p>People mixed up trips they had booked with trips they could join. They also hesitated between "View Details" and "Join Trip". One button now covers both, and your own trip gets its own label.</p>
+<h2>What we changed when creating a trip</h2>
+<div class="pair"><figure><img src="../../assets/img/gp-create-before.jpg" alt="Create a Trip screen before testing"><figcaption><b>Before.</b> Empty grey boxes gave no hint about what to enter.</figcaption></figure><figure><img src="../../assets/img/gp-create-after.jpg" alt="Create a Trip screen after testing, with a date format hint and shopping duration options"><figcaption><b>After.</b> The date box shows the format. Shopping time is now a choice, so people are matched with others on a similar schedule.</figcaption></figure></div>
+<p>This was the slowest task in round one at 95 seconds. We also reworded how the app asks about bags, because people weren't sure whose bags it meant.</p>
+<h2>What happened in round two</h2>
+<figure class="pic"><svg viewBox="0 0 660 424" role="img" aria-label="Time per task fell from round 1 to round 2: create a trip 95.0 to 44.2 seconds, join a trip 30.2 to 17.7, view trip details 23.4 to 13.7, find account settings 9.4 to 7.7" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" fill="#1D2A2A"><rect width="660" height="424" fill="#fff"/><text x="32" y="44" font-size="21" font-weight="600">Average time per task, in seconds</text><rect x="32" y="62" width="16" height="16" fill="#A9C4C1"/><text x="56" y="76" font-size="16">Round 1 (3 people)</text><rect x="222" y="62" width="16" height="16" fill="#0F5C5C"/><text x="246" y="76" font-size="16">Round 2 (6 people)</text><text x="32" y="141" font-size="17">Create a trip</text><rect x="222" y="108" width="352" height="23" fill="#A9C4C1"/><text x="582" y="126" font-size="17" font-weight="600">95.0</text><rect x="222" y="135" width="164" height="23" fill="#0F5C5C"/><text x="394" y="153" font-size="17" font-weight="600">44.2</text><text x="32" y="219" font-size="17">Join a trip</text><rect x="222" y="186" width="112" height="23" fill="#A9C4C1"/><text x="342" y="204" font-size="17" font-weight="600">30.2</text><rect x="222" y="213" width="65" height="23" fill="#0F5C5C"/><text x="295" y="231" font-size="17" font-weight="600">17.7</text><text x="32" y="297" font-size="17">View trip details</text><rect x="222" y="264" width="87" height="23" fill="#A9C4C1"/><text x="317" y="282" font-size="17" font-weight="600">23.4</text><rect x="222" y="291" width="51" height="23" fill="#0F5C5C"/><text x="281" y="309" font-size="17" font-weight="600">13.7</text><text x="32" y="375" font-size="17">Find account settings</text><rect x="222" y="342" width="35" height="23" fill="#A9C4C1"/><text x="265" y="360" font-size="17" font-weight="600">9.4</text><rect x="222" y="369" width="28" height="23" fill="#0F5C5C"/><text x="258" y="387" font-size="17" font-weight="600">7.7</text></svg></figure>
+<p>Six new people completed all 24 tasks. Creating a trip took less than half the time, and the average usability score rose to 94.2.</p>
+<p>Mistakes didn't go away. We counted 7 across 24 attempts, compared with 2 across 12 in round one. Two came from the new calendar, which people couldn't work out how to close.</p>
 <h2>What I'd do next</h2>
-<ul><li>Run a small pilot with real trips. A prototype can't show whether people trust a stranger, turn up on time, or feel good about the split.</li><li>Test matching when few people are online. The app only helps if there is someone to match with.</li><li>Design for cancellations and last-minute changes.</li></ul>
+<ul><li>Fix the calendar, and show clearly when a task is finished.</li><li>Pilot it with real trips. A prototype can't show whether people trust a stranger or turn up on time.</li><li>Design the cost split. The prototype shows a fare, but we never built the splitting.</li><li>Test matching when few people are online.</li></ul>
 <h2>Limits</h2>
-<p>Both rounds used a prototype in a controlled setting, and the first score was already high. The gain is encouraging, but it doesn't show that people would use the app every week.</p>
+<p>Nine people in total is a small test. We also shortened the script and changed one task between rounds, so some of the time saved may come from that.</p>
 </article></main></body></html>

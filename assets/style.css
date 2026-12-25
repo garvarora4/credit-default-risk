@@ -48,3 +48,10 @@ figure{margin:28px 0}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .group h3{font-size:18px}.group span{font-size:14px;color:var(--soft)}
 .group p{margin:0}
 @media(max-width:860px){.group,.group li{grid-template-columns:1fr}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin:28px 0}
+.pair figure{margin:0}.pair img,.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.pair figcaption b{color:var(--ink)}
+.narrow{max-width:300px}
+.about{border-top:1px solid var(--line);padding:56px 0}
+.about p{max-width:62ch;margin:14px 0 0}
+@media(max-width:480px){.top .name,.top nav a{white-space:nowrap}.top{gap:10px}.top nav{gap:13px;font-size:14px}.top .name{font-size:17px}}
