@@ -40,3 +40,11 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;v
 figure{margin:28px 0}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 @media(max-width:720px){.item{grid-template-columns:1fr;gap:24px;padding:36px 0}.item .pic{order:-1}.hero{padding:48px 0 40px}.more dl{grid-template-columns:1fr;gap:4px}.more dd{margin-bottom:16px}.facts{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero.all{padding-bottom:36px}
+.group{border-top:1px solid var(--line);padding:40px 0 28px;display:grid;grid-template-columns:230px 1fr;gap:16px 40px}
+.group h2{font-size:23px}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{display:grid;grid-template-columns:240px 1fr;gap:6px 32px;padding:0 0 24px}
+.group h3{font-size:18px}.group span{font-size:14px;color:var(--soft)}
+.group p{margin:0}
+@media(max-width:860px){.group,.group li{grid-template-columns:1fr}}
